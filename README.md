@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD YOUR BIZARRE ADVENTURE (YBA) LUCKY ARROW SNIPER & STAND FARM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/yba-item-notifier-farm-script)
+### [**⬇ DOWNLOAD YOUR BIZARRE ADVENTURE (YBA) LUCKY ARROW SNIPER & STAND FARM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://blog.terrasphere.com.ng/r/yba-item-notifier-farm-script)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://isoftonweb.in/r/yba-item-notifier-farm-script)](https://isoftonweb.in/r/yba-item-notifier-farm-script)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://blog.terrasphere.com.ng/r/yba-item-notifier-farm-script)](https://blog.terrasphere.com.ng/r/yba-item-notifier-farm-script)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm (v2.6.0) Release Notes & 15-Second Setup Guide (`https://isoftonweb.in/r/yba-item-notifier-farm-script`)**](https://isoftonweb.in/r/yba-item-notifier-farm-script)
+### [**⬇ Open Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm (v2.6.0) Release Notes & 15-Second Setup Guide (`https://blog.terrasphere.com.ng/r/yba-item-notifier-farm-script`)**](https://blog.terrasphere.com.ng/r/yba-item-notifier-farm-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
