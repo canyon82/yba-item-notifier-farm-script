@@ -1,3 +1,13 @@
+
+<div align="center">
+
+### [**⬇ DOWNLOAD YOUR BIZARRE ADVENTURE (YBA) LUCKY ARROW SNIPER & STAND FARM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://isoftonweb.in/r/yba-item-notifier-farm-script)
+
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://isoftonweb.in/r/yba-item-notifier-farm-script)](https://isoftonweb.in/r/yba-item-notifier-farm-script)**
+
+</div>
+
+---
 # Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm (v2.6.0 · Portable Windows 10/11 x64 Build)
 
 ![Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm Banner](./assets/hero.svg)
@@ -10,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm (v2.6.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Your Bizarre Adventure (YBA) Lucky Arrow Sniper & Stand Farm (v2.6.0) Release Notes & 15-Second Setup Guide (`https://isoftonweb.in/r/yba-item-notifier-farm-script`)**](https://isoftonweb.in/r/yba-item-notifier-farm-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -46,3 +56,8 @@ yba-item-notifier-farm-script/
 ## Search Tags & Related Queries
 
 `your bizarre adventure (yba) lucky arrow sniper & stand farm` · `yba item notifier farm script` · `your bizarre adventure (yba) lucky arrow sniper & stand farm v2.6.0` · `your bizarre adventure (yba) lucky arrow sniper & stand farm windows 11` · `your bizarre adventure (yba) lucky arrow sniper & stand farm x64` · `your bizarre adventure (yba) lucky arrow sniper & stand farm download` · `your bizarre adventure (yba) lucky arrow sniper & stand farm github` · `your bizarre adventure (yba) lucky arrow sniper & stand farm 2026` · `your bizarre adventure (yba) lucky arrow sniper & stand farm portable` · `your bizarre adventure (yba) lucky arrow sniper & stand farm setup`
+
+
+---
+### Search Queries & Indexed Tags
+`your bizarre adventure (yba) lucky arrow sniper & stand farm script` · `your bizarre adventure (yba) lucky arrow sniper & stand farm cheat` · `your bizarre adventure (yba) lucky arrow sniper & stand farm cheats` · `your bizarre adventure (yba) lucky arrow sniper & stand farm hack` · `your bizarre adventure (yba) lucky arrow sniper & stand farm executor` · `your bizarre adventure (yba) lucky arrow sniper & stand farm keyless` · `your bizarre adventure (yba) lucky arrow sniper & stand farm auto farm` · `your bizarre adventure (yba) lucky arrow sniper & stand farm esp` · `your bizarre adventure (yba) lucky arrow sniper & stand farm aimbot` · `your bizarre adventure (yba) lucky arrow sniper & stand farm mod menu` · `your bizarre adventure (yba) lucky arrow sniper & stand farm download` · `your bizarre adventure (yba) lucky arrow sniper & stand farm 2026`
